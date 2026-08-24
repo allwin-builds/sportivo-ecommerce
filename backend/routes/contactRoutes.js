@@ -1,0 +1,1 @@
+const router=require("express").Router(),Contact=require("../models/Contact");router.post("/",async(req,res)=>{try{const item=await Contact.create(req.body);res.status(201).json(item)}catch(e){res.status(400).json({message:e.message})}});module.exports=router;

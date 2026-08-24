@@ -1,0 +1,1 @@
+const router=require("express").Router(),c=require("../controllers/orderController");router.post("/",c.createOrder);router.get("/:id",c.getOrder);module.exports=router;

@@ -1,0 +1,1 @@
+const mongoose=require("mongoose");const schema=new mongoose.Schema({name:{type:String,required:true},category:String,sport:String,description:String,price:Number,originalPrice:Number,discount:Number,rating:Number,reviews:Number,image:String,stock:Number,brand:String,material:String},{timestamps:true});module.exports=mongoose.model("Product",schema);
